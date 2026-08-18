@@ -1,0 +1,1 @@
+console.log("today i can write code in javascript");
